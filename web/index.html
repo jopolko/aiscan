@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free AI Visibility &amp; GEO Scanner - No Signup Required</title>
+<meta name="description" content="Instantly check whether ChatGPT, Claude, Perplexity, and Google AI Overviews can read and cite your pages. Free GEO readiness tool, no account or API key needed. Results in 30 seconds.">
+<link rel="canonical" href="https://joshuaopolko.com/aiscan/">
+<meta name="indexnow-key" content="e6dd8a9584e84721834940b6d57564b6">
+<meta name="msvalidate.01" content="031F717E86CB83B9DBDA9CE26F9D6824">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1GZN9MX2P4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1GZN9MX2P4');</script>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://joshuaopolko.com/aiscan/">
+<meta property="og:title" content="Free AI Visibility &amp; GEO Scanner - No Signup Required">
+<meta property="og:description" content="Check whether ChatGPT, Claude, Perplexity, and Google AI Overviews can read and cite your pages. Free, no account needed, results in 30 seconds.">
+<meta property="og:image" content="https://joshuaopolko.com/aiscan/static/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://joshuaopolko.com/aiscan/static/og.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://joshuaopolko.com/aiscan/#app","name":"AI Readiness Scanner","description":"Free GEO and AI visibility scanner. Checks whether ChatGPT, Claude, Perplexity, and Google AI Overviews can read and cite a website. No signup required.","url":"https://joshuaopolko.com/aiscan/","applicationCategory":"SEOApplication","operatingSystem":"Web Browser","datePublished":"2026-06-01","dateModified":"2026-07-06","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","@id":"https://joshuaopolko.com/#person","name":"Joshua Opolko","url":"https://joshuaopolko.com"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".hero h1",".hero p",".check-card h3",".check-card p"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this AI visibility tool free?","acceptedAnswer":{"@type":"Answer","text":"Yes. No account, no credit card, no signup. Enter a domain and get a full GEO readiness report in under 30 seconds."}},{"@type":"Question","name":"Which AI bots does the scanner check?","acceptedAnswer":{"@type":"Answer","text":"Fourteen bots: GPTBot and OAI-SearchBot (OpenAI), ClaudeBot and Claude-Web (Anthropic), PerplexityBot, Google-Extended (Gemini/AI Overviews), Bingbot (Microsoft/Copilot), Amazonbot, meta-externalagent (Meta AI), DuckDuckBot (DuckDuckGo/DuckAssist), Bytespider (ByteDance/TikTok), Applebot-Extended (Apple Intelligence), CCBot, and cohere-ai."}},{"@type":"Question","name":"What is GEO and why does it matter?","acceptedAnswer":{"@type":"Answer","text":"Generative Engine Optimization (GEO) is the practice of making your content readable and citable by AI systems like ChatGPT, Claude, and Perplexity. Unlike traditional SEO, GEO focuses on structured data quality, passage-level citability, and per-bot access rules rather than keyword ranking."}},{"@type":"Question","name":"How is this different from paid AI SEO tools?","acceptedAnswer":{"@type":"Answer","text":"No account is required and all scores come from deterministic code, not AI-generated estimates. Every failed check shows exactly what to fix, with no findings gated behind a paywall."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://joshuaopolko.com/#person","name":"Joshua Opolko","url":"https://joshuaopolko.com"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Joshua Opolko","item":"https://joshuaopolko.com"},{"@type":"ListItem","position":2,"name":"AI Readiness Scanner","item":"https://joshuaopolko.com/aiscan/"}]}]}
+</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f9fafb;color:#111827;min-height:100vh;line-height:1.6}
+a{color:#2563eb;text-decoration:none}
+a:hover{text-decoration:underline}
+
+.hero{max-width:900px;margin:0 auto;padding:60px 24px 0}
+.hero h1{font-size:2.2rem;font-weight:700;letter-spacing:-0.02em;color:#111827;line-height:1.2;margin-bottom:16px;text-align:center}
+.hero h1 span{color:#2563eb}
+.hero p{font-size:1.1rem;color:#6b7280;margin-bottom:40px}
+
+.scan-form{display:flex;gap:10px;max-width:600px}
+.scan-form input{flex:1;padding:14px 18px;border-radius:8px;border:1.5px solid #d1d5db;background:#ffffff;color:#111827;font-size:1rem;outline:none;transition:border-color .2s;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.scan-form input:focus{border-color:#2563eb}
+.scan-form input::placeholder{color:#9ca3af}
+.scan-form button{padding:14px 28px;background:#2563eb;color:#ffffff;border:none;border-radius:8px;font-size:1rem;font-weight:600;cursor:pointer;white-space:nowrap;transition:background .2s}
+.scan-form button:hover{background:#1d4ed8}
+.scan-form button:disabled{background:#d1d5db;color:#9ca3af;cursor:not-allowed}
+
+.what-we-check{max-width:900px;margin:0 auto;padding:40px 24px 60px;border-top:1px solid #e5e7eb}
+.check-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+@media(max-width:520px){.check-grid{grid-template-columns:1fr}}
+.check-card{background:#ffffff;border:1px solid #e5e7eb;border-radius:8px;padding:16px 18px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.check-card h3{font-size:.9rem;font-weight:600;color:#374151;margin-bottom:6px}
+.check-card p{font-size:.82rem;color:#6b7280}
+.section-info-btn{background:none;border:none;color:#2563eb;font-size:.8rem;cursor:pointer;padding:1px 4px;line-height:1;vertical-align:middle;opacity:.7}
+.section-info-btn:hover{opacity:1}
+.tech-tip-wrap{position:relative;display:inline-flex;align-items:center}
+.tech-tip{display:none;position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);background:#1f2937;color:#f3f4f6;font-size:.75rem;line-height:1.5;padding:8px 10px;border-radius:6px;width:220px;z-index:200;white-space:normal;text-align:left;font-weight:400;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+
+.progress-wrap{max-width:680px;margin:0 auto;padding:0 24px;display:none}
+.progress-steps{display:flex;flex-direction:column;gap:6px;padding:28px 0}
+.p-step{display:flex;align-items:center;gap:12px;font-size:.9rem;color:#9ca3af;transition:color .3s}
+.p-step.done{color:#6b7280}
+.p-step.running{color:#111827}
+.p-icon{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:700;flex-shrink:0}
+.p-step.done .p-icon{background:#dbeafe;color:#2563eb}
+.p-step.running .p-icon{border:2px solid #e5e7eb;border-top-color:#2563eb;animation:spin .7s linear infinite}
+.p-step.pending .p-icon{background:#f3f4f6;color:#9ca3af}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.report{max-width:900px;margin:0 auto;padding:0 24px 80px;display:none}
+
+.report-card{background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:24px;margin-bottom:16px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+
+.score-overview-card{display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap}
+.score-col{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:130px}
+.overall-grade-label{font-size:.78rem;color:#6b7280;font-weight:500;text-align:center}
+.overall-grade-badge{display:inline-block;font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px}
+.scan-meta{font-size:.72rem;color:#9ca3af;text-align:center;margin-top:4px;max-width:200px;word-break:break-all;line-height:1.4}
+
+.cat-cards-row{display:flex;gap:10px;flex-wrap:wrap;flex:1;align-items:stretch}
+.cat-card{background:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;padding:14px 16px;flex:1 1 110px;max-width:160px;display:flex;flex-direction:column;gap:4px}
+.cat-name{font-size:.7rem;color:#6b7280;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.cat-num{font-size:1.65rem;font-weight:700;line-height:1.1}
+.cat-grade{display:inline-block;font-size:.7rem;font-weight:700;padding:2px 8px;border-radius:999px;align-self:flex-start;margin-top:2px}
+
+.pages-scanned-note{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;margin-bottom:16px;font-size:.82rem;color:#6b7280;line-height:1.6;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.psn-label{font-weight:600;color:#374151;margin-right:4px}
+.scanned-chip{font-family:monospace;font-size:.78rem;background:#f3f4f6;color:#4b5563;padding:2px 7px;border-radius:3px;margin:0 2px;display:inline-block}
+.psn-why{display:block;margin-top:6px;color:#9ca3af}
+
+.issues-header-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.issues-heading{font-size:1rem;font-weight:700;color:#111827}
+
+.impact-group+.impact-group{padding-top:28px;border-top:1px solid #e5e7eb}
+.impact-group-header{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;padding:0 0 8px;margin-bottom:4px}
+.impact-none{font-size:.82rem;color:#9ca3af;padding:7px 0 4px}
+.issue-cat-prefix{font-size:.68rem;font-weight:700;color:#9ca3af;text-transform:uppercase;letter-spacing:.05em;margin-right:6px;flex-shrink:0}
+.issue-row{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #f3f4f6}
+.issue-row:last-child{border-bottom:none}
+.issue-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:7px}
+.issue-dot-critical{background:#dc2626}
+.issue-dot-high{background:#ea580c}
+.issue-dot-warning{background:#d97706}
+.issue-dot-info{background:#6b7280}
+.issue-body{flex:1;min-width:0}
+.issue-msg{color:#111827;font-size:.875rem;line-height:1.5}
+.issue-meta{display:flex;gap:8px;align-items:center;margin-top:4px;flex-wrap:wrap}
+.issue-cat-label{font-size:.75rem;color:#9ca3af}
+.impact-badge{font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:999px}
+.all-pass-msg{color:#16a34a;font-size:.875rem;padding:4px 0}
+
+.section{background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;margin-bottom:16px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.section-header{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;cursor:pointer;user-select:none;border-radius:12px 12px 0 0}
+.section-header:hover{background:#f9fafb}
+.section-title{font-size:.95rem;font-weight:600;color:#111827}
+.section-score{display:flex;align-items:center;gap:10px}
+.score-bar-wrap{width:80px;height:5px;background:#e5e7eb;border-radius:3px}
+.score-bar{height:5px;border-radius:3px;transition:width .4s ease}
+.score-num{font-size:.85rem;font-weight:700;min-width:32px;text-align:right}
+.chevron{color:#9ca3af;font-size:.8rem;transition:transform .2s}
+.section.open .chevron{transform:rotate(180deg)}
+
+.findings{padding:0 20px 16px;display:none}
+.section.open .findings{display:block}
+.finding{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #f3f4f6;font-size:.875rem;align-items:flex-start}
+.finding:last-child{border-bottom:none}
+.finding-icon{flex-shrink:0;width:18px;height:18px;margin-top:2px;display:flex;align-items:center;justify-content:center;border-radius:50%;font-size:.65rem;font-weight:700}
+.icon-pass{background:#dcfce7;color:#16a34a}
+.icon-fail-critical{background:#fee2e2;color:#dc2626}
+.icon-fail-high{background:#ffedd5;color:#ea580c}
+.icon-fail-warning{background:#fef9c3;color:#d97706}
+.icon-fail-info{background:#f3f4f6;color:#6b7280}
+.icon-info{background:#eff6ff;color:#2563eb}
+.finding-body{display:flex;flex-direction:column;gap:5px;flex:1;min-width:0}
+.finding-msg{color:#374151;line-height:1.5}
+.finding-pages{display:flex;flex-wrap:wrap;gap:4px}
+.affect-chip{font-size:.72rem;font-family:monospace;background:#f3f4f6;color:#4b5563;padding:2px 7px;border-radius:3px;text-decoration:none}
+.affect-chip:hover{background:#e5e7eb;color:#111827;text-decoration:none}
+.affect-all{background:#eff6ff;color:#2563eb}
+.affect-all:hover{background:#dbeafe}
+.page-scores{display:flex;flex-wrap:wrap;gap:14px;padding:8px 0 12px;border-bottom:1px solid #e5e7eb;margin-bottom:4px}
+.ps-item{display:flex;align-items:center;gap:5px}
+.ps-label{font-family:monospace;font-size:.75rem;color:#6b7280;text-decoration:none}
+.ps-label:hover{color:#111827;text-decoration:underline}
+.ps-score{font-size:.75rem;font-weight:700}
+details.fail-tally{margin-bottom:6px}
+details.fail-tally summary.fail-summary{font-size:.8rem;color:#dc2626;cursor:pointer;list-style:none;padding:4px 0 2px;user-select:none;font-weight:600}
+details.fail-tally summary.fail-summary::-webkit-details-marker{display:none}
+details.fail-tally summary.fail-summary::before{content:"▶ ";font-size:.65rem}
+details.fail-tally[open] summary.fail-summary::before{content:"▼ "}
+.fail-items{padding:2px 0 4px}
+details.pass-tally{border-top:1px solid #f3f4f6;margin-top:4px}
+details.pass-tally summary{font-size:.8rem;color:#16a34a;cursor:pointer;list-style:none;padding:6px 0 2px;user-select:none}
+details.pass-tally summary::-webkit-details-marker{display:none}
+details.pass-tally summary::before{content:"▶ ";font-size:.65rem}
+details.pass-tally[open] summary::before{content:"▼ "}
+.pass-items{padding:2px 0 4px}
+.pass-item{display:flex;gap:10px;padding:5px 0;font-size:.85rem;border-bottom:1px solid #f3f4f6}
+.pass-item:last-child{border-bottom:none}
+
+.bot-table{width:100%;border-collapse:collapse;font-size:.82rem;margin-top:12px}
+.bot-table th{text-align:left;color:#9ca3af;padding:6px 8px;border-bottom:1px solid #e5e7eb;font-weight:500}
+.bot-table td{padding:7px 8px;border-bottom:1px solid #f3f4f6;color:#374151}
+.bot-table tr:last-child td{border-bottom:none}
+.status-allowed{color:#16a34a;font-weight:600}
+.status-blocked{color:#dc2626;font-weight:600}
+.status-no-rule{color:#9ca3af}
+
+.cta-card{text-align:center;padding:32px 24px}
+.cta-card h3{font-size:1.05rem;font-weight:600;color:#111827;margin-bottom:8px}
+.cta-card p{font-size:.875rem;color:#6b7280;margin-bottom:20px}
+.cta-btn{display:inline-block;padding:12px 24px;background:#2563eb;color:#ffffff;border-radius:6px;font-weight:600;font-size:.9rem}
+.cta-btn:hover{background:#1d4ed8;text-decoration:none}
+
+.error-box{background:#fff5f5;border:1px solid #fca5a5;border-radius:8px;padding:20px;color:#b91c1c;font-size:.9rem}
+.coverage-notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:20px;color:#92400e;font-size:.9rem;margin-bottom:16px}
+
+footer{text-align:center;padding:32px 24px;color:#9ca3af;font-size:.8rem;border-top:1px solid #e5e7eb}
+
+.depth-row{display:flex;align-items:center;gap:8px;margin-top:8px}
+.depth-label{font-size:.8rem;color:#9ca3af}
+.depth-opts{display:flex;gap:4px}
+.depth-btn{font-size:.78rem;padding:3px 10px;border-radius:999px;border:1.5px solid #d1d5db;background:#fff;color:#6b7280;cursor:pointer;transition:all .15s}
+.depth-btn.active{border-color:#2563eb;color:#2563eb;background:#eff6ff;font-weight:600}
+.depth-btn:hover:not(.active){border-color:#9ca3af;color:#374151}
+
+.diff-banner{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;margin-bottom:16px;font-size:.85rem;flex-wrap:wrap}
+.diff-score{font-size:1.05rem;font-weight:700}
+.diff-meta{color:#6b7280;flex:1;min-width:0}
+.diff-share-btn{padding:5px 14px;background:#2563eb;color:#fff;border:none;border-radius:6px;font-size:.8rem;font-weight:600;cursor:pointer;white-space:nowrap;flex-shrink:0}
+.diff-share-btn:hover{background:#1d4ed8}
+
+.js-render-note{margin-top:6px;padding:7px 10px;background:#eff6ff;border-left:3px solid #93c5fd;border-radius:0 4px 4px 0;font-size:.75rem;color:#1e40af;line-height:1.5}
+.js-can{font-weight:600;color:#15803d}
+.js-cannot{font-weight:600;color:#b91c1c}
+.fix-details{margin-top:6px}
+.fix-summary{font-size:.78rem;color:#2563eb;cursor:pointer;list-style:none;user-select:none;display:inline-block}
+.fix-summary::-webkit-details-marker{display:none}
+.fix-summary::before{content:"▶ ";font-size:.6rem}
+.fix-details[open] .fix-summary::before{content:"▼ "}
+.fix-code{background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:10px 12px;font-size:.75rem;font-family:monospace;white-space:pre-wrap;word-break:break-word;margin-top:6px;color:#1e293b;line-height:1.5;display:block}
+
+.passage-details{margin-top:10px}
+.passage-summary{font-size:.8rem;color:#2563eb;cursor:pointer;list-style:none;padding:4px 0;user-select:none}
+.passage-summary::-webkit-details-marker{display:none}
+.passage-summary::before{content:"▶ ";font-size:.6rem}
+.passage-details[open] .passage-summary::before{content:"▼ "}
+.passage-list{display:flex;flex-direction:column;gap:8px;padding:8px 0 4px}
+.passage-item{background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px 12px}
+.passage-src{font-size:.7rem;color:#9ca3af;font-family:monospace;margin-bottom:4px}
+.passage-text{font-size:.82rem;color:#374151;line-height:1.6;font-style:italic}
+.passage-wc{font-size:.7rem;color:#9ca3af;margin-top:4px}
+
+.info-btn{background:none;border:1px solid transparent;color:#9ca3af;font-size:.85rem;cursor:pointer;padding:2px 5px;border-radius:4px;line-height:1;flex-shrink:0;margin-left:4px;transition:all .15s}
+.info-btn:hover{color:#2563eb;background:#eff6ff;border-color:#bfdbfe}
+.section.explain-open .info-btn{color:#2563eb;background:#dbeafe;border-color:#93c5fd}
+.section.open .chevron{transform:rotate(180deg);color:#374151}
+.score-explain{padding:12px 20px 14px;background:#f8fafc;border-top:1px solid #e5e7eb;display:none;font-size:.82rem}
+.section.explain-open .score-explain{display:block}
+.se-desc{color:#6b7280;line-height:1.5;margin-bottom:10px}
+.se-section{margin-bottom:8px}
+.se-head{font-size:.72rem;font-weight:600;color:#9ca3af;text-transform:uppercase;letter-spacing:.04em;margin-bottom:5px}
+.se-row{display:flex;flex-direction:column;gap:3px}
+.se-item{display:flex;align-items:flex-start;gap:6px;line-height:1.4;color:#374151}
+.se-pill{display:inline-block;font-size:.7rem;font-weight:700;padding:1px 6px;border-radius:999px;white-space:nowrap;flex-shrink:0;margin-top:1px}
+.se-earn{background:#dcfce7;color:#16a34a}
+.se-miss{background:#f3f4f6;color:#9ca3af}
+.se-note{font-size:.75rem;color:#9ca3af;margin-top:8px;border-top:1px solid #e5e7eb;padding-top:8px}
+.faq-section{max-width:900px;margin:0 auto;padding:0 24px 60px}
+.faq-section h2{font-size:.85rem;color:#9ca3af;text-transform:uppercase;letter-spacing:.08em;font-weight:600;margin-bottom:16px}
+.faq-list{display:flex;flex-direction:column;gap:2px}
+.faq-item{background:#ffffff;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.faq-item summary{padding:14px 18px;cursor:pointer;font-size:.9rem;color:#374151;font-weight:500;list-style:none;user-select:none;display:flex;justify-content:space-between;align-items:center}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"▼";font-size:.65rem;color:#9ca3af;flex-shrink:0;margin-left:8px}
+.faq-item[open] summary::after{content:"▲"}
+.faq-item p{padding:0 18px 14px;font-size:.875rem;color:#6b7280;line-height:1.6}
+
+@media(max-width:640px){
+  html,body{max-width:100%;overflow-x:hidden}
+  .hero{padding:32px 16px 0}
+  .hero h1{font-size:1.65rem}
+  .scan-form{flex-wrap:wrap}
+  .scan-form button{width:100%}
+  .report{padding:0 12px 60px}
+  .report-card{padding:16px}
+  .score-overview-card{flex-direction:column;gap:16px}
+  .cat-cards-row{display:grid;grid-template-columns:1fr 1fr}
+  .cat-card{max-width:none}
+  .section-header{padding:12px 14px}
+  .score-bar-wrap{width:50px}
+  .findings{padding:0 14px 12px}
+  .score-explain{padding:10px 14px 12px}
+  .what-we-check{padding:30px 16px 40px}
+  .faq-section{padding:0 16px 40px}
+  .progress-wrap{padding:0 12px}
+}
+</style>
+</head>
+<body>
+
+<div style="max-width:900px;margin:0 auto;padding:16px 24px 0">
+  <a href="https://joshuaopolko.com" style="font-size:.78rem;color:#9ca3af;text-decoration:none;letter-spacing:.01em">joshuaopolko.com</a>
+</div>
+
+<div class="hero" id="hero">
+  <h1>Is your site <span>visible to AI</span>?</h1>
+  <p>Free <a href="https://joshuaopolko.com/geo-field-manual/" target="_blank" rel="noopener">GEO</a> readiness scan. Check whether ChatGPT, Claude, Perplexity, and Google AI Overviews can actually read and cite your pages. No account or API key needed. Scores are deterministic - the same site always gets the same result. Only your site can change them.</p>
+  <form class="scan-form" id="scanForm">
+    <input type="text" id="urlInput" placeholder="yoursite.com or yoursite.com/page/" autocomplete="url" spellcheck="false" required>
+    <button type="submit" id="scanBtn">Scan now</button>
+  </form>
+  <div class="depth-row" id="depthRow">
+    <span class="depth-label">Pages to scan:</span>
+    <div class="depth-opts">
+      <button type="button" class="depth-btn active" data-depth="5">5</button>
+      <button type="button" class="depth-btn" data-depth="10">10</button>
+      <button type="button" class="depth-btn" data-depth="20">20</button>
+    </div>
+  </div>
+  <p style="font-size:.82rem;color:#9ca3af;margin-top:10px;margin-bottom:0">Domain scan: picks your homepage plus a spread of newest, middle, and oldest pages from your sitemap for a representative sample. Or paste a specific page URL to inspect just that page.</p>
+</div>
+
+<div class="progress-wrap" id="progressWrap">
+  <div class="progress-steps" id="progressSteps"></div>
+</div>
+
+<div class="report" id="reportBox"></div>
+
+<div class="what-we-check">
+  <h2 style="font-size:.85rem;color:#6b7280;text-transform:uppercase;letter-spacing:.08em;font-weight:600;margin-bottom:0">What we check</h2>
+  <div class="check-grid">
+    <div class="check-card">
+      <h3>AI Bot Access</h3>
+      <p>Per-bot robots.txt rules for GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Bingbot (Copilot), Amazonbot, Meta AI, and 7 more. Plus live HTTP verification to catch WAF blocks.</p>
+    </div>
+    <div class="check-card">
+      <h3>Structured Data</h3>
+      <p>JSON-LD type coverage, required property completeness, entity anchoring, and @id integrity. Not just "schema present/absent."</p>
+    </div>
+    <div class="check-card">
+      <h3>Citability</h3>
+      <p>Heading hierarchy, answer-first structure, question-form headings, content density, and date freshness. What makes AI models actually quote you.</p>
+    </div>
+    <div class="check-card">
+      <h3>Sitemap &amp; Discoverability</h3>
+      <p>Sitemap health, IndexNow (Bing/ChatGPT push indexing), Bing site verification, lastmod freshness, and dead URL detection.</p>
+    </div>
+    <div class="check-card">
+      <h3>Technical Access</h3>
+      <p>Whether AI can actually read your content once inside: client-side rendering detection (invisible to most AI), noindex directives, nosnippet meta tags (which block AI from quoting you), canonical tags, mobile viewport, and HTTPS.</p>
+    </div>
+    <div class="check-card">
+      <h3>Entity &amp; Social Presence</h3>
+      <p>sameAs links to social profiles and authoritative external databases in Organization/Person schema. Wikipedia entity presence. The off-site identity signals that confirm your brand is real and improve AI citation confidence.</p>
+    </div>
+  </div>
+</div>
+
+<div class="faq-section">
+  <h2>Common questions</h2>
+  <div class="faq-list">
+    <details class="faq-item">
+      <summary>Is this tool free?</summary>
+      <p>Yes. No account, no credit card, no signup. Enter a domain and get a full GEO readiness report in under 30 seconds.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Which AI bots does it check?</summary>
+      <p>Fourteen bots: GPTBot and OAI-SearchBot (OpenAI), ClaudeBot and Claude-Web (Anthropic), PerplexityBot, Google-Extended (Gemini/AI Overviews), Bingbot (Microsoft/Copilot), Amazonbot, meta-externalagent (Meta AI), DuckDuckBot (DuckAssist), Bytespider (ByteDance), Applebot-Extended (Apple Intelligence), CCBot, and cohere-ai.</p>
+    </details>
+    <details class="faq-item">
+      <summary>What is <a href="https://joshuaopolko.com/geo-field-manual/" target="_blank" rel="noopener">GEO</a>?</summary>
+      <p>Generative Engine Optimization: making your content readable and citable by AI systems. Unlike traditional SEO, GEO targets structured data, passage-level citability, and bot access rules, not keyword ranking.</p>
+    </details>
+    <details class="faq-item">
+      <summary>How is this different from paid AI visibility tools?</summary>
+      <p>No account required. All scores come from deterministic code, not AI estimates. Every failed check shows exactly what to fix, with nothing gated behind a paywall.</p>
+    </details>
+  </div>
+</div>
+
+<footer>
+  AI Readiness Scanner by <a href="https://joshuaopolko.com">Joshua Opolko</a>. <time datetime="2026-06-01">Launched June 2026.</time>
+</footer>
+
+<script src="static/scan.js?v=37"></script>
+</body>
+</html>

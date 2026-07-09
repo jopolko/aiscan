@@ -1,0 +1,86 @@
+{
+  "GPTBot": {
+    "ua": "GPTBot/1.0",
+    "owner": "OpenAI / ChatGPT",
+    "role": "search",
+    "url": "https://platform.openai.com/docs/gptbot"
+  },
+  "OAI-SearchBot": {
+    "ua": "OAI-SearchBot/1.0",
+    "owner": "OpenAI / ChatGPT Search",
+    "role": "search",
+    "url": "https://platform.openai.com/docs/bots"
+  },
+  "ClaudeBot": {
+    "ua": "ClaudeBot/1.0",
+    "owner": "Anthropic / Claude",
+    "role": "training",
+    "url": "https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web"
+  },
+  "Claude-Web": {
+    "ua": "Claude-Web/1.0",
+    "owner": "Anthropic / Claude (legacy)",
+    "role": "training",
+    "url": "https://support.anthropic.com/en/articles/8896518"
+  },
+  "PerplexityBot": {
+    "ua": "PerplexityBot/1.0",
+    "owner": "Perplexity AI",
+    "role": "search",
+    "url": "https://docs.perplexity.ai/guides/bots"
+  },
+  "Google-Extended": {
+    "ua": "Google-Extended",
+    "owner": "Google (Gemini / AI Overviews)",
+    "role": "search",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/google-extended"
+  },
+  "Bingbot": {
+    "ua": "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)",
+    "owner": "Microsoft / Bing / Copilot",
+    "role": "search",
+    "url": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0"
+  },
+  "Amazonbot": {
+    "ua": "Amazonbot/0.1",
+    "owner": "Amazon / Alexa AI",
+    "role": "training",
+    "url": "https://developer.amazon.com/amazonbot"
+  },
+  "meta-externalagent": {
+    "ua": "meta-externalagent/1.1",
+    "owner": "Meta AI",
+    "role": "training",
+    "url": "https://developers.facebook.com/docs/sharing/webmasters/crawler"
+  },
+  "CCBot": {
+    "ua": "CCBot/2.0 (https://commoncrawl.org/faq/)",
+    "owner": "Common Crawl (AI training datasets)",
+    "role": "training",
+    "url": "https://commoncrawl.org/faq/"
+  },
+  "Bytespider": {
+    "ua": "Bytespider",
+    "owner": "ByteDance / TikTok AI",
+    "role": "training",
+    "url": "https://bytedance.com"
+  },
+  "Applebot-Extended": {
+    "ua": "Applebot-Extended",
+    "owner": "Apple (Apple Intelligence)",
+    "role": "training",
+    "url": "https://support.apple.com/en-us/111900"
+  },
+  "DuckDuckBot": {
+    "ua": "DuckDuckBot/1.0",
+    "owner": "DuckDuckGo / DuckAssist AI",
+    "role": "search",
+    "url": "https://duckduckgo.com/duckduckbot"
+  },
+  "cohere-ai": {
+    "ua": "cohere-ai/1.0",
+    "owner": "Cohere AI",
+    "role": "training",
+    "url": "https://cohere.com"
+  }
+}

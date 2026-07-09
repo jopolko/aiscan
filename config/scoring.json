@@ -1,0 +1,21 @@
+{
+  "weights": {
+    "robots": 0.25,
+    "structured_data": 0.20,
+    "citability": 0.20,
+    "sitemap": 0.15,
+    "technical": 0.20
+  },
+  "grades": {
+    "A": 90,
+    "B": 75,
+    "C": 60,
+    "D": 40
+  },
+  "timeouts": {
+    "connect": 6,
+    "read": 12
+  },
+  "max_sitemap_check": 10,
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+}

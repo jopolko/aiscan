@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+
+# Runtime scan data (generated; not source)
+data/reports/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Environment secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
